@@ -26,7 +26,7 @@ The two methods answer slightly different questions:
 * **Hardware-ID discovery** asks which physical Devices are present.
 * **Address discovery** asks which addresses within a diagnostic domain are occupied.
 
-Once a Device has been found, MyHOME Suite can proceed with an [[Diagnostic Device Interview]].
+Once a Device has been found, MyHOME Suite can proceed with a [[Diagnostic Device Interview]].
 
 If the hardware ID or address of the Device is already known, the discovery phase can be skipped entirely.
 
