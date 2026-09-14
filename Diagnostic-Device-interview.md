@@ -677,4 +677,3 @@ See [[MHCatalogue Database]].
 * [[Module Configuration and DIM35]]
 * [[Diagnostic WHAT Reference]]
 * [[MHCatalogue Database]]
-* [[Open Questions]]
