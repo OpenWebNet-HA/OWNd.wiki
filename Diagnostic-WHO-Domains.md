@@ -356,4 +356,3 @@ This model is strongly supported by MyHOME Suite behavior, but the exact boundar
 - [[MHCatalogue Systems and Buses]]
 - [[MHCatalogue Device Model]]
 - [[Diagnostic Protocol Reverse Engineering]]
-- [[Open Questions]]
