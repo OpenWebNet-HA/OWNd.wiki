@@ -127,10 +127,6 @@ The meaning of `VALUE2` remains deliberately unresolved.
 
 Several possible correlations have been investigated, but none has been established sufficiently to assign a semantic meaning.
 
-It should therefore be documented simply as:
-
-See [[DIM1 - Device Identity]].
-
 ## `DIM2` — Firmware Information
 
 ```text id="dim012"
@@ -144,8 +140,6 @@ R → EN_FIRMWARE.firmware_R
 B → EN_BUILDS.firmware_b
 ```
 Firmware information is particularly important because the Objects, configuration properties, and allowed values supported by a Device can depend on firmware.
-
-See [[DIM2 - Firmware Information]].
 
 ## `DIM3` — Unknown Device Metadata
 
@@ -207,8 +201,6 @@ DIM7
 The meanings and polarity of individual bits have not yet been established for `WHO1001`.
 Bit definitions documented for another Diagnostic WHO domain should not automatically be transferred to `WHO1001`.
 
-See [[DIM7 - Diagnostic Bitmask]].
-
 ## `DIM13` — Hardware ID
 
 ```text id="dim021"
@@ -230,7 +222,7 @@ For documentation, it is normalized to an eight-character uppercase hexadecimal 
 `DIM13` is also used for hardware-ID Device discovery.
 For example `*#1001*0*13##` requests Device enumeration under `WHO1001`.
 
-See [[DIM13 - Hardware ID]] and [[Diagnostic Device Discovery]].
+See [[Diagnostic Device Discovery]].
 
 # Module and Object Dimensions
 
@@ -524,7 +516,7 @@ Write:
 #DIM35 → MyHOME Suite assigns property
 ```
 
-See [[DIM35 - Module Configuration]].
+See [[Module Configuration and DIM35]].
 
 ## `DIM310` — Object-Specific Information
 
@@ -841,13 +833,9 @@ Effective MyHOME Suite configuration
 * [[Diagnostic Configuration Reading]]
 * [[Diagnostic Device Programming]]
 * [[Diagnostic WHAT Reference]]
-* [[DIM1 - Device Identity]]
-* [[DIM2 - Firmware Information]]
-* [[DIM7 - Diagnostic Bitmask]]
-* [[DIM13 - Hardware ID]]
 * [[Device Modules and DIM30]]
 * [[Module Addressing and DIM32]]
-* [[DIM35 - Module Configuration]]
+* [[Module Configuration and DIM35]]
 * [[Configuration Filters]]
 * [[MHCatalogue Database]]
 * [[MHCatalogue Configuration Schema]]
