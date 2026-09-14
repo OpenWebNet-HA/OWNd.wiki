@@ -89,8 +89,6 @@ After this request, the Device begins its individual interview.
 
 No preceding DIM13 enumeration is required when the hardware ID is already known.
 
-See [[DIM13 - Hardware ID]].
-
 ## Interview by Domain Address
 
 A Device can also be interviewed directly through its native address within the Diagnostic WHO domain.
@@ -269,8 +267,6 @@ B = 0
 
 Firmware information is important because the Modules, Objects, configuration properties, and allowed configuration values exposed by a Device can depend on its firmware.
 
-See [[DIM2 - Firmware Information]].
-
 ## Dimensions 3 to 6 - Unknown Device-Level Metadata
 
 Several additional dimensions occur during the description phase.
@@ -301,10 +297,6 @@ For example:
 The current evidence supports treating this as a **24-bit diagnostic/fault state**.
 
 The meanings and polarity of the individual bits have not yet been fully established.
-
-Detailed interpretation belongs in:
-
-[[DIM7 - Diagnostic Bitmask]]
 
 ## Dimension 13 - Hardware Identity
 
@@ -337,8 +329,6 @@ domain address
       ↕
 physical hardware ID
 ```
-
-See [[DIM13 - Hardware ID]].
 
 ## Dimension 30 - Module Enumeration
 
@@ -518,7 +508,7 @@ The detailed configuration phase is covered separately in:
 
 and:
 
-[[DIM35 - Module Configuration]]
+[[Module Configuration and DIM35]]
 
 # End of Configuration Reading
 
