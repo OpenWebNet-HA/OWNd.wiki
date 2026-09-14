@@ -88,6 +88,8 @@ A physical Device's diagnostic `WHERE`, however, should not automatically be tre
 
 A Device may expose several Modules with different addresses.
 
+See [[Diagnostic Address Discovery]]
+
 # Device Selection
 
 Once a Device has been discovered, MyHOME Suite can select it by hardware ID for a particular operation.
