@@ -315,7 +315,7 @@ The detailed protocol is divided into separate wiki topics:
 * [[Objects]]
 * [[Virgin Objects]]
 * [[Module Addressing and DIM32]]
-* [[DIM35 - Module Configuration]]
+* [[Module Configuration and DIM35]]
 * [[Diagnostic Device Programming]]
 * [[Diagnostic DIM Reference]]
 * [[Diagnostic WHAT Reference]]
