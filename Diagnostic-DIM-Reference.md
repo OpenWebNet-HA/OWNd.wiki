@@ -238,17 +238,25 @@ See [[DIM13 - Hardware ID]] and [[Diagnostic Device Discovery]].
 
 `DIM30` is one of the most important diagnostic dimensions because it describes the logical structure exposed by a physical Device.
 
-```text id="dim026"
-*#1001*WHERE*30*INTERNAL_SLOT*OBJECT_ID*FLAG##
+```text
+*#1001*WHERE*30*INTERNAL_SLOT*OBJECT_ID*DISABLED##
 ```
 
-The principal fields are:
+| Field | Meaning |
+|---|---|
+| `WHERE` | Device/address context |
+| `INTERNAL_SLOT` | Internal Module slot index |
+| `OBJECT_ID` | Object associated with the Module |
+| `DISABLED` | Module enabled/disabled state |
 
-| Field           | Interpretation                    |
-| --------------- | --------------------------------- |
-| `INTERNAL_SLOT` | Protocol-level Module index       |
-| `OBJECT_ID`     | Object associated with the Module |
-| `FLAG`          | Unknown Module/Object state flag  |
+`DISABLED` has the observed values:
+
+| Value | Meaning |
+|---:|---|
+| `0` | Module enabled |
+| `1` | Module disabled |
+
+`DISABLED` is a reverse-engineered field name rather than a known official OpenWebNet name.
 
 The primary relationship is:
 
@@ -292,11 +300,31 @@ The `INTERNAL_SLOT` value is an internal protocol index.
 It should **not** be assumed to equal the Module number displayed by MyHOME Suite.
 Captured Devices demonstrate that the two numbering schemes can differ, especially when configuration of Module 1 disables Module 2, in this case the following Modules number is shifted.
 
-### Final Flag
+### Enabled State
 
-The final `FLAG` field remains unresolved.
+Across the investigated captures, `DISABLED=0` correlates with enabled Modules that participate in subsequent configuration reporting, while `DISABLED=1` correlates with Modules disabled in MyHOME Suite.
 
-See [[Device Modules and DIM30]].
+The final field can therefore be interpreted as a Module enabled/disabled state rather than as part of Object identification.
+
+### Write Form
+
+An Object can be assigned to an internal Module slot using the observed write form:
+
+```text
+*#1001*WHERE*#30*INTERNAL_SLOT*OBJECT_ID##
+```
+
+For example:
+
+```text
+*#1001*0*#30*3*406##
+```
+
+assigns Object `406`, **Scheduled scenario PLUS**, to internal slot `3`.
+
+The `DISABLED` field is present in the read form but is not included in the observed `#DIM30` write form.
+
+See [[Device Modules and DIM30]], [[Objects]], and [[Virgin Objects]].
 
 ## `DIM32` — Intrinsic Module Address
 
