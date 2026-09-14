@@ -4,7 +4,7 @@ The **MH Catalogue Database** is the SQLite catalogue used by MyHOME Suite to de
 
 It provides the static model that MyHOME Suite combines with information read from a physical installation.
 
-<img width="2404" height="2953" alt="MHCatalogue_ERD_current" src="https://github.com/user-attachments/assets/d4e80292-6c1a-4e9c-acaa-8046c56b9e0f" />
+<img alt="MHCatalogue_ERD_current" src="https://github.com/user-attachments/assets/d4e80292-6c1a-4e9c-acaa-8046c56b9e0f" />
 
 The database does **not** represent the current state of an installation. Instead, it describes how supported hardware and its possible configurations should be interpreted.
 
