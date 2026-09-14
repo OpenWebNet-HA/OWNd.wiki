@@ -322,3 +322,5 @@ The detailed protocol is divided into separate wiki topics:
 * [[Diagnostic WHAT Reference]]
 * [[MHCatalogue Database]]
 * [[Diagnostic Protocol Reverse Engineering]]
+* [[DIM1 ‐ Device Identity]]
+* [[DIM30, 32 and 35 ‐ Object and Module Configuration Identification]]
