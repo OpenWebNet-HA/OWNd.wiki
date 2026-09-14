@@ -212,6 +212,6 @@ This separates two distinct operations:
 - [[Device Modules and DIM30]]
 - [[MHCatalogue Object Model]]
 - [[MHCatalogue Configuration Schema]]
-- [[MH Catalogue Database]]
+- [[MHCatalogue Database]]
 - [[Diagnostic Device Interview]]
 - [[Diagnostic Configuration Reading]]
