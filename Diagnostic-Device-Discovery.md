@@ -36,6 +36,8 @@ Hardware-ID discovery enumerates physical Devices independently of their configu
 
 This is particularly useful because a hardware ID remains capable of identifying a Device even when the Device is unconfigured or its normal system address is unknown.
 
+`DIM13` discovery is Device-oriented and that native A/PL discovery is documented in [[Diagnostic Address Discovery]]
+
 ## General Sequence
 
 Under the Automation Diagnostic domain (`WHO1001`), a complete scan begins with:
@@ -70,8 +72,6 @@ The same identifier can conventionally be represented as an eight-character hexa
 ```
 
 Hardware IDs should therefore be normalized in documentation and tooling as **eight-character, zero-padded, uppercase hexadecimal values**.
-
-See [[DIM13 - Hardware ID]].
 
 ### Discovery State
 
@@ -392,7 +392,6 @@ Everything after that point belongs to the Device interview and configuration ph
 * [[Diagnostic Address Discovery]]
 * [[Diagnostic Device Interview]]
 * [[DIM1 - Device Identity]]
-* [[DIM13 - Hardware ID]]
 * [[Diagnostic WHAT Reference]]
 * [[Device Modules and DIM30]]
 * [[Diagnostic Protocol Reverse Engineering]]
