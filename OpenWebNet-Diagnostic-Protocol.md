@@ -146,7 +146,7 @@ Device
 
 The MyHOME Suite catalogue database provides the metadata necessary to translate many of these raw protocol values into meaningful configuration properties.
 
-See [[DIM35 - Module Configuration]] and [[MHCatalogue Configuration Schema]].
+See [[Module Configuration and DIM35]] and [[MHCatalogue Configuration Schema]].
 
 # Diagnostic Domains
 
