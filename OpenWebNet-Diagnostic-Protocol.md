@@ -108,7 +108,7 @@ Some configurable Modules can initially contain a **Virgin Object**, representin
 
 The diagnostic protocol uses `DIM30` to describe the relationship between Modules and Objects.
 
-See [[Objects]], [[Virgin Objects]], and [[DIM30 - Module and Object Enumeration]].
+See [[Objects]], [[Virgin Objects]], [[Device Modules and DIM30]], and [[Diagnostic DIM Reference]].
 
 ## Configuration
 
