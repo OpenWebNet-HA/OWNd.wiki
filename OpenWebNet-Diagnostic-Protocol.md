@@ -309,6 +309,7 @@ Once configured, those Objects participate in the appropriate ordinary OpenWebNe
 The detailed protocol is divided into separate wiki topics:
 
 * [[Diagnostic WHO Domains]]
+* [[Diagnostic Address Discovery]]
 * [[Diagnostic Device Discovery]]
 * [[Diagnostic Device Interview]]
 * [[Device Modules and DIM30]]
