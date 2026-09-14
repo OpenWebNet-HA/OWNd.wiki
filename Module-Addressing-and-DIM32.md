@@ -260,6 +260,6 @@ DIM35 → Object configuration,
 - [[Objects]]
 - [[Diagnostic Device Interview]]
 - [[Diagnostic Configuration Reading]]
-- [[DIM35 - Module Configuration]]
+- [[Module Configuration and DIM35]]
 - [[MHCatalogue Configuration Schema]]
-- [[MH Catalogue Database]]
+- [[MHCatalogue Database]]
