@@ -133,24 +133,6 @@ This demonstrates that a Device can contain both:
 - Modules with several selectable Objects;
 - Modules whose Object choice is effectively fixed.
 
-# Relationship with `DIM30`
-
-`DIM30` reports the Object associated with each internal Module slot.
-
-For a configured Module, this can be a normal Object:
-
-```text
-*#1001*0015*30*1*164*0##
-```
-
-Here internal slot `1` reports Object `164`, **Scenarios daylight sensor**.
-
-Other `DIM30` entries can expose values associated with unconfigured or alternative Module states.
-
-However, the final `DIM30` flag must **not** be interpreted as selecting between the normal Object and Virgin Object namespaces. Capture evidence has disproved that simple interpretation.
-
-See [[Device Modules and DIM30]].
-
 # Virgin Objects vs Objects
 
 Virgin Objects and Objects serve different purposes:
